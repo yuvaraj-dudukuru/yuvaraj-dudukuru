@@ -2,41 +2,6 @@
   "user": "yuvaraj-dudukuru",
   "days": [
     {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-12-10",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-14",
       "level": 0,
       "count": 0
@@ -1855,11 +1820,16 @@
       "date": "2026-12-12",
       "level": 2,
       "count": 9
+    },
+    {
+      "date": "2026-12-13",
+      "level": 0,
+      "count": 0
     }
   ],
-  "total": 1092,
+  "total": 1090,
   "longest_streak": 19,
-  "current_streak": 7,
-  "start": "2025-12-07",
-  "end": "2026-12-12"
+  "current_streak": 0,
+  "start": "2025-12-14",
+  "end": "2026-12-13"
 }
