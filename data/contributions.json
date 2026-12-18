@@ -1844,12 +1844,17 @@
     {
       "date": "2026-12-17",
       "level": 1,
-      "count": 1
+      "count": 3
+    },
+    {
+      "date": "2026-12-18",
+      "level": 1,
+      "count": 7
     }
   ],
-  "total": 1117,
+  "total": 1126,
   "longest_streak": 19,
-  "current_streak": 4,
+  "current_streak": 5,
   "start": "2025-12-14",
-  "end": "2026-12-17"
+  "end": "2026-12-18"
 }
