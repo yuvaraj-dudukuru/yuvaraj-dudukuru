@@ -44,7 +44,7 @@
 
 ### 🎓 Also
 
-Co-Founder & COO at **Fraylon Technologies LLP**, Hyderabad — where I lead the technical side and run training programs in Python, AI/ML and web development. Final-year B.Tech in AI & Data Science.
+COO at **Fraylon Technologies LLP**, Hyderabad — where I lead the technical side and run training programs in Python, AI/ML and web development. Final-year B.Tech in AI & Data Science.
 
 <div align="center">
 <sub>The portrait, info card and heatmap above are generated from <a href="scripts/">scripts/</a> and refreshed daily by a GitHub Action.</sub>

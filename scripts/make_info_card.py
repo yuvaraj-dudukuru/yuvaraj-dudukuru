@@ -8,11 +8,11 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "info-card.svg"
 
 HEADER = "yuvaraj@fraylon"
-HOSTLINE = "Co-Founder & COO · Fraylon Technologies LLP"
+HOSTLINE = "COO · Fraylon Technologies LLP"
 
 ROWS = [
     ("name",      "Dudukuru Yuvaraj"),
-    ("role",      "Co-Founder & COO @ Fraylon Technologies"),
+    ("role",      "COO @ Fraylon Technologies"),
     ("education", "B.Tech AI & Data Science '27 · St. Mary's"),
     ("stack",     "React · TypeScript · Node.js · Python"),
     ("ai",        "Gemini API · GenAI apps · CS50P / CS50AI"),
