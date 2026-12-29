@@ -1828,13 +1828,18 @@
     },
     {
       "date": "2026-12-28",
-      "level": 1,
-      "count": 1
+      "level": 3,
+      "count": 17
+    },
+    {
+      "date": "2026-12-29",
+      "level": 3,
+      "count": 20
     }
   ],
-  "total": 1206,
+  "total": 1242,
   "longest_streak": 19,
-  "current_streak": 4,
+  "current_streak": 5,
   "start": "2025-12-28",
-  "end": "2026-12-28"
+  "end": "2026-12-29"
 }
